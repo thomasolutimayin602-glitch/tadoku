@@ -1,0 +1,1087 @@
+{
+  "slug": "sunday_cleaning",
+  "title": "日曜日の 大そうじ",
+  "output_dir": "assets/comics/sunday_cleaning",
+  "pages": [
+    {
+      "page": 1,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-01-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 日曜日の 朝です 家の 中は 少し きたないです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-01-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 今日は 大そうじを します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-01-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 祖母が 来週 来ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-01-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: マイ 私も 手伝います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-01-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹 私も できます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-01-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 では 部屋を 分けましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-02-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 台所です 母は 皿を 洗います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-02-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ 私は 何を しますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-02-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 茶わんを 並べて ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-02-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 はしは どこですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-02-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 引き出しの 中です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-02-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイは はしを 出します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-03-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 居間です 父は 新聞と 雑誌を 分けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-03-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 古い 新聞は この 箱へ 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-03-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ 新しい 雑誌は 本だなですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-03-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 はい 右の 棚に 置きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-03-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 テレビの 下に ごみが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-03-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 よく 見つけました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-04-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイは ほうきで 床を 掃きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-04-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹は ぞうきんで 台を ふきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-04-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 ぞうきんが 冷たいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-04-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ 水で ぬらしたから だよ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-04-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 転ばない ように ゆっくり\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-04-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 二人は うなずきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-05-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 寝室です ふとんが たたんで ありません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-05-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 ふとんを 押し入れに 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-05-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ まくらは 上ですか 下ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-05-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 上に 置いて ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-05-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 服は たんすですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-05-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 そうです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-06-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: たんすの 前です 古い シャツが 出て 来ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-06-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ これは 小さいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-06-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 去年の シャツですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-06-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 私が 着られますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-06-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 少し 大きいかも しれません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-06-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ きれいに たたみます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-07-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 洗面所です 歯ブラシが たくさん あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-07-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 古い 物と 新しい 物を 分けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-07-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 これは だれの ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-07-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ 色が 青いから 父の です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-07-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 正しいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-07-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹は 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-08-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 風呂の 前です 水が 少し あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-08-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 ここは すべるから 気をつけて\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-08-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ ぞうきんで ふきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-08-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 私は 外で 待ちます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-08-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 それが 安全です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-08-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイは 床を きれいに します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-09-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: トイレです 父が 新しい 紙を 置きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-09-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 紙は 棚の 上です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-09-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 下には 置きませんか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-09-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父 ぬれると 困ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-09-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: マイ なるほど\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-09-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 父は ドアを 開けて 風を 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-10-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 昼です みんなは 少し 休みます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-10-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 母 お茶を 飲みましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-10-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 父 そうじは 半分 終わりました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-10-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: マイ まだ 私の 部屋が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-10-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 妹 おもちゃが 多いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-10-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: みんなは 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-11-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: マイの 部屋です 本が 床に あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-11-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: マイ 本は 本だなに 返します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-11-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 妹 ノートは 机の 上ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-11-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: マイ うん 鉛筆は 箱の 中\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-11-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 妹 消しゴムは どこですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-11-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: マイ 机の 下に 落ちています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-12-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 机の 下です 小さい 鍵が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-12-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 妹 これは 何の 鍵ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-12-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイ 分かりません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-12-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 父を 呼びます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-12-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 父 古い 箱の 鍵かも しれません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-12-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 母 祖母の 箱でしょうか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-13-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 押し入れの 奥に 古い 箱が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-13-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 父 この 箱は 祖母の 物です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-13-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイ 開けても いいですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-13-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 母 祖母に 電話で 聞きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-13-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母 開けて いいですよ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-13-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイは 鍵を 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-14-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 箱が ゆっくり 開きます 中に 写真立てが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-14-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 妹 古い 写真です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-14-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 父 これは 若い 時の 祖母ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-14-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 母 花びんも あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-14-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイ 大切な 物ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-14-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: みんなは 静かに 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-15-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 箱の 中に 手紙も あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-15-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 母 祖母から 父への 手紙です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-15-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 父 小さい 時にもらいました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-15-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイ 読んでも いいですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-15-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 父 あとで 一緒に 読みましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-15-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 妹は 写真を 大切に 持ちます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-16-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 午後です 父は ラジオの 電池を 替えます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-16-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 父 古い 電池は ごみ箱へ 入れません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-16-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: マイ どこへ 出しますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-16-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 父 店の 回収箱へ 持って 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-16-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 妹 覚えました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-16-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 父は 電池を 袋に 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-17-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 庭です 風が 暖かいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-17-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 母 ふとんを 外に 出します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-17-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: マイ 太陽で ふとんが 暖かく なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-17-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 妹 まくらも 出しますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-17-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 母 はい でも 雨が 来たら 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-17-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 空には 白い 雲が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-18-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 庭の すみに 小さい 花が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-18-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 妹 この 花は 何ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-18-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 母 祖母が 去年 植えました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-18-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: マイ 今年も 咲きましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-18-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 父 来週 祖母が 喜びます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-18-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic pond in a green public park.\nScene cue: 妹は 水を あげます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-19-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 夕方です 家の 中が きれいに なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-19-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: マイ 部屋が 広く 見えます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-19-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹 前は 狭いと 思いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-19-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 物が 多かったからです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-19-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 使う 物だけ 出しましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-19-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: マイは うなずきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-20-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母は 晩ごはんを 作ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-20-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: マイ 野菜を 切りますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-20-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 にんじんを 小さく 切って ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-20-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹 私は 皿を 出します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-20-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 はしを 並べます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-20-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: みんなで 食事の 用意を します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-21-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 食卓です みそしると ごはんが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-21-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 父 そうじの 後の ごはんは おいしいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-21-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 妹 私も たくさん 手伝いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-21-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 母 えらかったです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-21-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: マイ 鍵を 見つけて よかった\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-21-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 父は 写真立てを 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-22-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 夜です 父は 祖母の 手紙を 読みます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-22-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 父 これは 私が 一年生の 時の 手紙です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-22-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: マイ 何と 書いて ありますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-22-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 父 毎日 元気に 学びなさい と\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-22-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 妹 祖母は やさしいですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-22-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 家族は 静かに 聞きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-23-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 月曜日です マイは 学校で 話します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-23-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 大そうじで 鍵を 見つけたのですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-23-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: マイ はい 祖母の 箱が 開きました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-23-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 友だち 面白いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-23-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 物を 片づけると 大切な 物も 見つかります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-23-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: マイは うれしく なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-24-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 金曜日です 祖母が 家に 来ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-24-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 祖母 まあ きれいな 家ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-24-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹 私が 台を ふきました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-24-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: マイ 私は 本を 片づけました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-24-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 古い 箱も 開けました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-24-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 祖母は びっくり します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-25-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母は 写真立てを 手に 取ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-25-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母 なくしたと 思って いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-25-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイ 机の 下の 鍵で 開きました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-25-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母 よく 見つけましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-25-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 妹 写真の 祖母は 若いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-25-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母は 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-26-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母は 花びんを テーブルに 置きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-26-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 母 庭の 花を 入れましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-26-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 妹 私が 水を あげた 花です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-26-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母 きれいに 咲きましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-26-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイ 来年も 咲きますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-26-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 祖母 きっと 咲きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-27-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 土曜日です 家族は 祖母と 写真を 撮ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-27-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 写真立てに 入れましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-27-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: マイ 古い 写真の となりに 新しい 写真です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-27-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹 同じ 家族ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-27-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 祖母 大切な 思い出です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-27-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: みんなは 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-28-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 夕方です マイは 自分の 机を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-28-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイ これから 毎日 少し 片づけます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-28-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 妹 私も おもちゃを 箱に 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-28-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 母 少しずつ すれば 簡単です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-28-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 父 ためると 大変です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-28-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: マイは ノートに 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-29-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 夜です きれいな 部屋に 月の 光が 入ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-29-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: マイ そうじは 疲れるけど 気持ちが いいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-29-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 祖母 家も 心も 明るく なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-29-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 妹 また 手伝います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-29-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 母 ありがとう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-29-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 日曜日の 大そうじの 物語は 終わります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 1,
+      "output": "assets/comics/sunday_cleaning/page-30-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 次の 朝です マイは 服を たんすに 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 2,
+      "output": "assets/comics/sunday_cleaning/page-30-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: マイ 上は シャツ 下は ズボン\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 3,
+      "output": "assets/comics/sunday_cleaning/page-30-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹 私は スカートを 右に 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 4,
+      "output": "assets/comics/sunday_cleaning/page-30-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 よく 整理できました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 5,
+      "output": "assets/comics/sunday_cleaning/page-30-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 探し物が 少なく なりますね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 6,
+      "output": "assets/comics/sunday_cleaning/page-30-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 家族の 新しい 習慣が 始まります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    }
+  ]
+}

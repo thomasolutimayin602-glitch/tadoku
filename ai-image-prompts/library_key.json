@@ -1,0 +1,1087 @@
+{
+  "slug": "library_key",
+  "title": "図書館の 小さい 鍵",
+  "output_dir": "assets/comics/library_key",
+  "pages": [
+    {
+      "page": 1,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-01-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校の 図書館です リナは 本を 返します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-01-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ この 本は とても 面白かったです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-01-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 図書館の 先生 次は 何を 読みますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-01-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ 動物の 本が いいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-01-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 机の 下で 小さい 鍵が 光ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-01-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ これは 何の 鍵ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-02-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 図書館の 先生は 鍵を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-02-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 先生 古い 本箱の 鍵かも しれません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-02-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: リナ 本箱は どこですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-02-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 先生 資料室に あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-02-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: リナ 届けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-02-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 先生 一緒に 行きましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-03-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 資料室です 古い 本箱が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-03-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 先生 この 鍵で 開くか 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-03-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 鍵は 入りますが 回りません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-03-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: リナ 違う 鍵ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-03-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: 先生 ラベルに 音楽室と 書いて あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-03-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school reference archive room.\nScene cue: リナ 音楽室へ 行きましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-04-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: 音楽室です ピアノが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-04-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: 音楽の 先生 鍵を 探して いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-04-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: リナ これですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-04-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: 先生 形は 似ています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-04-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: 先生は 棚を 開けて みます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-04-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: でも 鍵は 合いません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-05-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: 音楽の 先生は 思い出します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-05-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: 先生 昨日 放送室の 前で 鍵を 見ました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-05-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: リナ 放送室ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-05-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: 先生 昼の 放送で 使う 部屋です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-05-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: リナ 次は 放送室ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-05-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school music classroom with a piano.\nScene cue: リナは メモを 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-06-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 放送室の 前です ドアは 閉まっています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-06-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: リナ だれか いますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-06-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 中から 声が します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-06-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 放送委員 はい 今 開けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-06-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: リナ 小さい 鍵を 探しています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-06-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 放送委員は 机を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-07-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 放送室です マイクと 時計が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-07-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 放送委員 この 鍵では ありません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-07-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: リナ どこで 見ましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-07-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 放送委員 朝 体育館へ 持って 行く 箱に ありました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-07-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: リナ 体育館へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-07-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school broadcasting studio with microphone and equipment.\nScene cue: 放送委員 気をつけて\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-08-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school gymnasium indoor court.\nScene cue: 体育館です バスケットボールの 音が します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-08-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school gymnasium indoor court.\nScene cue: 体育の 先生 どうしましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-08-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school gymnasium indoor court.\nScene cue: リナ この 鍵の 持ち主を 探しています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-08-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school gymnasium indoor court.\nScene cue: 体育の 先生 運動会の 倉庫の 鍵に 似ています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-08-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school gymnasium indoor court.\nScene cue: リナ 倉庫は どこですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-08-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school gymnasium indoor court.\nScene cue: 先生 体育館の うしろです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-09-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school sports equipment storage shed.\nScene cue: 倉庫の 前です 大きい ドアが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-09-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school sports equipment storage shed.\nScene cue: 体育の 先生が 鍵を 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-09-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school sports equipment storage shed.\nScene cue: 鍵は 少し 回りますが 開きません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-09-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school sports equipment storage shed.\nScene cue: 先生 惜しいけど 違います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-09-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school sports equipment storage shed.\nScene cue: リナ まだ 探します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-09-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school sports equipment storage shed.\nScene cue: 先生 職員室で 聞いて みて\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-10-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 職員室です 先生たちが 仕事を しています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-10-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ この 鍵の 持ち主を 知りませんか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-10-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 教頭先生 写真を 撮って 校内に 知らせましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-10-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ お願いします\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-10-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生は 紙に 鍵の 絵を かきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-10-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナは 少し 安心します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-11-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 昼休みです 放送で お知らせが 流れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-11-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 放送委員 小さい 鍵を 預かっています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-11-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナは 図書館で 待ちます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-11-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 友だち 探し物ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-11-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ はい 持ち主を 探しています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-11-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 友だちも 手伝うと 言います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-12-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 友だちは 鍵を よく 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-12-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 友だち 星の 形が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-12-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ 本当です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-12-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 友だち 星の 形なら 理科室かも\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-12-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ 星の 勉強を しますね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-12-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 二人は 理科室へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-13-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 理科室です 地球儀と 星の 絵が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-13-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 理科の 先生 鍵ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-13-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ 星の 形が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-13-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生 天体クラブの 箱に 似ています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-13-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生は 箱を 出します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-13-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: でも 鍵は 合いません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-14-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 理科の 先生は 棚を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-14-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生 天体クラブは 今日 屋上を 使います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-14-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ 屋上へ 行っても いいですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-14-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生 先生と 一緒なら いいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-14-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 友だち 私も 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-14-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 三人は 階段を 上がります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-15-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 屋上です 空が 広いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-15-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 天体クラブの 生徒が 望遠鏡を 直しています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-15-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ この 鍵を 知っていますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-15-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 生徒 私たちの では ありません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-15-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 生徒 でも 星の キーホルダーは 美術室で 作りました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-15-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ 美術室へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-16-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 美術室です 色の 紙が たくさん あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-16-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 美術の 先生 星の キーホルダーですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-16-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナ ここで 作りましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-16-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生 六年生の クラブで 作りました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-16-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生 名前は 裏に あるかも しれません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-16-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: リナは 裏を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-17-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 鍵の 裏に 小さい 字が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-17-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: リナ 『青組』と 書いて あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-17-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 友だち 青組は 文化祭の 係です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-17-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 美術の 先生 文化祭の 部屋は 会議室です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-17-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: リナ 会議室へ 行きましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-17-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 手がかりが はっきり します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-18-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 会議室です 机が 並んで います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-18-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 文化祭の 係が ポスターを 作っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-18-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: リナ 青組の 鍵を 探していますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-18-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 係の 人 はい ずっと 探して いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-18-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: リナ これですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-18-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 係の 人の 顔が 明るく なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-19-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 係の 人は 鍵を 受け取ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-19-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 係の 人 これは 展示箱の 鍵です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-19-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: リナ 展示箱には 何が 入っていますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-19-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 係の 人 みんなの 作品です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-19-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 友だち 開けられないと 困りますね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-19-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 係の 人 本当に 助かりました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-20-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 会議室の すみです 展示箱が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-20-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 係の 人が 鍵を 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-20-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 今度は ドアが 開きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-20-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: リナ 合いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-20-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 中には 絵と 写真が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-20-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: みんなは ほっと します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-21-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 図書館へ 戻ります 先生が 待っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-21-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: リナ 持ち主が 分かりました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-21-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 先生 よく 最後まで 探しましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-21-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 友だち 手がかりを 一つずつ 見ました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-21-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 先生 図書館にも 探す 本が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-21-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: リナ 次は 探偵の 本を 読みたいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-22-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school front gate after school in the afternoon.\nScene cue: 放課後です リナは 探偵の 本を 借ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-22-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school front gate after school in the afternoon.\nScene cue: 先生 貸出カードを 出して ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-22-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school front gate after school in the afternoon.\nScene cue: リナ はい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-22-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school front gate after school in the afternoon.\nScene cue: 先生は カードに 日付を 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-22-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school front gate after school in the afternoon.\nScene cue: リナ 返す 日を 忘れません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-22-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: school front gate after school in the afternoon.\nScene cue: 本が かばんに 入ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-23-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 家です リナは 今日の 話を します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-23-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 学校を たくさん 歩きましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-23-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: リナ 音楽室 放送室 体育館へ 行きました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-23-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 よく 聞いて 探しました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-23-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: リナ 一人では できませんでした\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-23-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 家族は うなずきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-24-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 夜です リナは 本を 読みます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-24-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 本の 中の 探偵も 手がかりを 探します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-24-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: リナ 今日と 同じです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-24-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 弟 鍵は 見つかったの\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-24-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: リナ うん 会議室の 鍵だった\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-24-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 弟は びっくり します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-25-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 次の日です 学校に 文化祭の ポスターが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-25-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ 昨日の 展示箱ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-25-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 係の 人 おかげで 準備が できました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-25-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 友だち 見に 行きたいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-25-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ 昼休みに 行きましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-25-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 二人は 約束します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-26-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 昼休みです 展示箱の 前に 人が 集まります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-26-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 係の 人 どうぞ 見て ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-26-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ きれいな 絵です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-26-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 友だち 写真も あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-26-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 係の 人 鍵が なかったら 出せませんでした\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-26-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナは うれしく なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-27-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生も 展示を 見に 来ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-27-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 物を 拾ったら 大人に 届けること\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-27-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ はい 昨日 分かりました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-27-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 そして 手がかりを よく 見ること\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-27-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 友だち 一人で 決めないことも 大切です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-27-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生は 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-28-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 図書館です リナは 新しい ノートを 作ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-28-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ 読んだ 本の 名前を 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-28-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 友だち 鍵の 事件も 書いて\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-28-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ いいですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-28-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ノートの 一ページ目に 星を かきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-28-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 小さい 鍵の 絵も かきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-29-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 夕方です リナは 図書館の 窓を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-29-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 空に 星が 一つ 見えます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-29-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ 星の 鍵から 始まったんだ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-29-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 次は どんな 本を 探しますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-29-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: リナ 宇宙の 本も 読みたいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-29-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生は 本棚を 指さします\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 1,
+      "output": "assets/comics/library_key/page-30-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 夜の 家です リナは 本を 閉じます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 2,
+      "output": "assets/comics/library_key/page-30-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: リナ 探すと 分かることが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 3,
+      "output": "assets/comics/library_key/page-30-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 よい 一日でしたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 4,
+      "output": "assets/comics/library_key/page-30-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: リナ はい 明日も 図書館へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 5,
+      "output": "assets/comics/library_key/page-30-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 弟 ぼくも 行きたい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 6,
+      "output": "assets/comics/library_key/page-30-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 図書館の 鍵の 物語は 終わります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    }
+  ]
+}

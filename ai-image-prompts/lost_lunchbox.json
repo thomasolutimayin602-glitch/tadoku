@@ -1,0 +1,1087 @@
+{
+  "slug": "lost_lunchbox",
+  "title": "お弁当は どこですか",
+  "output_dir": "assets/comics/lost_lunchbox",
+  "pages": [
+    {
+      "page": 1,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-01-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 朝の 台所です 母は お弁当を 作っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-01-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 ユウ 今日は 遠足です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-01-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: ユウ はい 早く 起きました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-01-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 私も おにぎりを 見たいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-01-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 お茶も 持って 行ってね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-01-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: ユウは 青い かばんを 開けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-02-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 食卓です ごはんと みそしるが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-02-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 父 まず 朝ごはんを 食べましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-02-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: ユウ いただきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-02-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 妹 たまごも あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-02-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: 母 お弁当は かばんの 横です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-02-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home dining room with table.\nScene cue: ユウ あとで 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-03-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: 玄関です ユウは くつを はきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-03-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: 母 ハンカチは 持ちましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-03-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: ユウ はい ポケットに あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-03-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: 父 水とうも 忘れないで\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-03-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: ユウ 大丈夫です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-03-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: ユウは 急いで 家を 出ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-04-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 道です 友だちの ミナが 待っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-04-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ミナ おはよう 今日は 晴れですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-04-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ユウ いい 天気です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-04-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ミナ お弁当 楽しみです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-04-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ユウ 母の おにぎりが 好きです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-04-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 二人は 学校へ 歩きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-05-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: 教室です 先生が 出席を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-05-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: 先生 みんな 忘れ物は ありませんか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-05-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: ユウは かばんを 開けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-05-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: ユウ えっ お弁当が ありません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-05-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: ミナ 家に 忘れましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-05-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: ユウは 顔が 青く なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-06-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 先生の 机の 前です ユウは 先生に 話します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-06-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: ユウ お弁当を 忘れたかも しれません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-06-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 先生 落ち着いて 考えましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-06-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: ミナ 朝 かばんの 横に ありました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-06-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: 先生 通った 道を 思い出して\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-06-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: study desk in a cozy bedroom.\nScene cue: ユウ 玄関から 学校まで 探します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-07-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校の 入口です 守衛さんが います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-07-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ユウ お弁当箱を 見ませんでしたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-07-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 守衛さん 赤い ふくろなら 見ました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-07-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ミナ どこに ありましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-07-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 守衛さん 校門の 近くの ベンチです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-07-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 二人は ベンチへ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-08-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school main gate.\nScene cue: 校門の ベンチです 赤い ふくろが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-08-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school main gate.\nScene cue: ユウ これです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-08-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school main gate.\nScene cue: ミナ でも 中は 空です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-08-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school main gate.\nScene cue: ユウ どうして 空ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-08-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school main gate.\nScene cue: 小さい 紙が 入っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-08-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school main gate.\nScene cue: 紙には 妹の 絵が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-09-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ユウは 紙を 見ます 妹の 絵は 家の 絵です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-09-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ミナ 妹さんが 入れたのかな\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-09-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ユウ 朝 妹が お弁当を 見て いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-09-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 先生が 電話を します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-09-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 先生 家に 聞いて みましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-09-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ユウは うなずきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-10-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 職員室です 先生が 母に 電話します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-10-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 先生 お弁当は 家に ありますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-10-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 母 いいえ 朝 机に ありませんでした\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-10-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 母 妹が 赤い ふくろを 持って いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-10-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: ユウ やっぱり 妹だ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-10-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school teachers' staff room.\nScene cue: 母 妹は 近所の 公園へ 行きました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-11-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校の 近くの 公園です 妹が すべり台に います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-11-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ユウ ここに いたの\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-11-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 妹 お兄ちゃんの お弁当を 持って 来たかったの\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-11-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ミナ お弁当は どこですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-11-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 妹 うさぎさんの ベンチに 置きました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-11-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ユウ 一緒に 探そう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-12-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: うさぎの ベンチです 黄色い ふろしきが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-12-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ユウ これが お弁当です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-12-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 妹 ごめんなさい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-12-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ユウ 勝手に 持って 行くと 困るよ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-12-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 妹 はい もう しません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-12-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ミナは 時計を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-13-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 時計は 九時 二十分です 遠足の バスは 九時半です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-13-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ミナ あと 十分です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-13-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ 急ごう でも 妹も 一緒です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-13-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 妹 走れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-13-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ 走らないで 転ぶと 危ないです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-13-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 三人は 早く 歩きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-14-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校の 前です 先生が 待っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-14-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 見つかりましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-14-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ユウ はい 公園に ありました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-14-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 妹 私が 持って 行きました ごめんなさい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-14-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 正直に 言えて えらいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-14-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母も 走って 来ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-15-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母は 妹の 手を 取ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-15-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母 学校へ 入っては いけませんよ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-15-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 妹 はい ごめんなさい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-15-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母 ユウ お弁当は 大丈夫ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-15-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ユウ はい 中も きれいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-15-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 バスへ 行きましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-16-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 遠足の バスです 友だちが 手を 振ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-16-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 友だち ユウ 早く\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-16-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ 今 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-16-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ミナ 間に合いましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-16-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ みんなの おかげです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-16-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: バスは 山の 公園へ 向かいます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-17-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: バスの 中です みんなが 歌を 歌います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-17-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 先生 大きい 声は だめです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-17-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ 小さい 声で 歌います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-17-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ミナ お弁当 楽しみですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-17-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ 今度は ちゃんと 持っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-17-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: かばんの 中で お弁当が ゆれます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-18-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: green public park with trees.\nScene cue: 山の 公園です 木が たくさん あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-18-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: green public park with trees.\nScene cue: 先生 まず 写真を 撮ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-18-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: green public park with trees.\nScene cue: ユウ ここに 立ちます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-18-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: green public park with trees.\nScene cue: ミナ 後ろに 花が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-18-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: green public park with trees.\nScene cue: 先生 はい 笑って\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-18-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: green public park with trees.\nScene cue: みんなは 写真を 撮ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-19-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: 昼です みんなは 芝生に すわります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-19-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: 先生 手を 洗いましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-19-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ユウ はい 水道で 洗いました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-19-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ミナ お弁当を 開けましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-19-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ユウは ふたを 開けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-19-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: 中に おにぎりと たまごが あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-20-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ユウは おにぎりを 食べます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-20-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ユウ おいしいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-20-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ミナ 私の サンドイッチも 食べますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-20-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ユウ 少し ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-20-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ミナ どうぞ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-20-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: 二人は おかずを 分けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-21-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: 食べた 後です 風が 少し 強く なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-21-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: 先生 ごみは ふくろに 入れて ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-21-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ユウ はい きれいに します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-21-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ミナ 赤い ふくろも 使えますね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-21-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: ユウ 今日 役に 立ちました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-21-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: grassy lawn field in a scenic park.\nScene cue: 二人は 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-22-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 午後です みんなは 森の 道を 歩きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-22-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 先生 右の 道へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-22-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ユウ 左は 池ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-22-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ミナ 鳥が います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-22-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 先生 静かに 見ましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-22-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: みんなは 鳥を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-23-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 帰りの バスです ユウは 少し ねむいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-23-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ミナ 今日は 大変でしたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-23-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ でも 楽しかったです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-23-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ミナ 妹さんも 勉強しましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-23-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ユウ 私も すぐ 入れることを 勉強しました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-23-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: バスは 学校へ 戻ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-24-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校です 母と 妹が 迎えに 来ています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-24-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 妹 お兄ちゃん お弁当 どうだった\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-24-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ユウ とても おいしかったよ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-24-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母 よかった\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-24-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 妹 今度は 私の お弁当も 作ってね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-24-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母は 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-25-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 家です ユウは お弁当箱を 洗います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-25-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 自分で 洗うのは いいですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-25-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ユウ 明日も 使います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-25-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹 私も 手伝います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-25-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ユウ ありがとう ふたを ふいて\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-25-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 妹は ふたを ふきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-26-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 夜です 父が 帰ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-26-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 父 遠足は どうでしたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-26-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ユウ お弁当事件が ありました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-26-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 妹 私が 持って 行きました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-26-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 父 次は 先に 聞きましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-26-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 妹 はい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-27-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ユウは ノートに 今日の ことを 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-27-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ユウ 朝は すぐ かばんに 入れる\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-27-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ミナから メッセージが 来ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-27-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ミナ 明日も 忘れ物に 気をつけよう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-27-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ユウ うん ありがとう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-27-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ユウは 返事を 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-28-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 次の 朝です 台所に 新しい お弁当が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-28-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 母 今日は 学校で 食べる 日です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-28-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: ユウ すぐ かばんに 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-28-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹 私は さわりません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-28-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: ユウ 見るだけなら いいよ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-28-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home kitchen.\nScene cue: 妹は にこにこ します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-29-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: 玄関です ユウは かばんを 確かめます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-29-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: ユウ お弁当 ハンカチ 水とう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-29-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: 母 全部 ありますね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-29-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: 妹 いってらっしゃい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-29-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: ユウ いってきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-29-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese home genkan entrance hall.\nScene cue: ユウは 元気に 学校へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 1,
+      "output": "assets/comics/lost_lunchbox/page-30-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: 教室です 先生が 笑っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 2,
+      "output": "assets/comics/lost_lunchbox/page-30-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: 先生 今日は 忘れ物は ありませんか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 3,
+      "output": "assets/comics/lost_lunchbox/page-30-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: ユウ ありません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 4,
+      "output": "assets/comics/lost_lunchbox/page-30-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: ミナ お弁当も あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 5,
+      "output": "assets/comics/lost_lunchbox/page-30-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: 先生 よく できました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 6,
+      "output": "assets/comics/lost_lunchbox/page-30-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school classroom with desks and blackboard.\nScene cue: お弁当探しの 物語は 終わります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    }
+  ]
+}

@@ -1,0 +1,1087 @@
+{
+  "slug": "weather_trip",
+  "title": "雨の日の 山の 旅行",
+  "output_dir": "assets/comics/weather_trip",
+  "pages": [
+    {
+      "page": 1,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-01-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 四月の 金曜日です ハルの クラスは 山へ 旅行に 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-01-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 明日は 早く 学校に 来て ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-01-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ハル 何時ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-01-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 七時 半です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-01-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ソラ 弁当と 水筒を 持ちます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 1,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-01-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: みんなは うれしそうです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-02-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 家です ハルは かばんを 開けます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-02-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 天気予報を 見ましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-02-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: テレビでは 明日の 雨を 言っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-02-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ハル 雨ですか 山は 大丈夫ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-02-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 山の 天気は 変わりやすいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 2,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-02-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 先生の 話を よく 聞いてね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-03-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 夜です ハルは 旅行の 用意を します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-03-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ハル 傘と 上着を 入れます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-03-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 母 帽子も 入れて ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-03-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 父 寒い 時は 上着を 着ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-03-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ハル カメラも 持ちたいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 3,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-03-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 母 なくさないで ね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-04-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town train station platform.\nScene cue: 土曜日の 朝です 空は 暗いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-04-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town train station platform.\nScene cue: ハル おはよう 雨は まだ ふって いません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-04-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town train station platform.\nScene cue: 母 朝ごはんを 食べて から 出かけます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-04-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town train station platform.\nScene cue: 父 駅まで 送ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-04-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town train station platform.\nScene cue: ハル いってきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 4,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-04-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town train station platform.\nScene cue: 母 いってらっしゃい\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-05-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校の 前です みんなが 集まっています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-05-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 山の 上は 雨です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-05-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ソラ 旅行は やめますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-05-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 先生 山の 道は 危ないので まず 博物館へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-05-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ハル 博物館なら 安全ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 5,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-05-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: みんなは バスに 乗ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-06-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: バスの 中です 雨が 窓に 当たります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-06-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ソラ 山が 見えません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-06-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ハル 雲が 多いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-06-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 先生 今日は 景色より 安全が 大切です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-06-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 女の子 博物館で 何を 見ますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 6,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-06-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 先生 山の 動物を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-07-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 博物館に 着きます 入口に 大きい 地図が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-07-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 先生 出口は 右です トイレは 左です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-07-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ハル メモに 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-07-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ソラ 迷わない ように します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-07-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 先生 二人で 一緒に 見て ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 7,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-07-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: みんなは 中へ 入ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-08-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 一つ目の 部屋です 山の 春の 写真が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-08-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ハル 春は 花が 多いですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-08-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ソラ 夏の 山は 緑です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-08-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 先生 秋は 葉が 赤く なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-08-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 女の子 冬は 雪ですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 8,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-08-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 先生 はい とても 寒いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-09-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 次の 部屋です 川と 魚の 絵が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-09-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ソラ 川の 水は 冷たいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-09-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ハル 魚が たくさん います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-09-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 先生 川で 遊ぶ 時は 大人と 一緒です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-09-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ハル 一人で 行きません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 9,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-09-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ソラも うなずきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-10-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 昼です みんなは 食堂で 弁当を 食べます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-10-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ハル おにぎりが 三つ あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-10-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: ソラ ぼくは パンを 二つ 持っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-10-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 女の子 くだものも あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-10-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: 先生 食べた 後で ごみを 片づけます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 10,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-10-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom interior.\nScene cue: みんなは 静かに 食べます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-11-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 午後です 雨が 少し 弱く なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-11-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 近くの 広場まで 歩きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-11-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ハル 山には 行きませんか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-11-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 今日は 山の 道へ 入りません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-11-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ソラ 安全が 一番ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 11,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-11-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生は 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-12-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger car interior.\nScene cue: 広場です 風が 強く ふきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-12-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger car interior.\nScene cue: 女の子の 帽子が 飛びます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-12-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger car interior.\nScene cue: 女の子 あっ 帽子\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-12-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger car interior.\nScene cue: ハル 追いかけます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-12-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger car interior.\nScene cue: 先生 走らないで 車に 気をつけて\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 12,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-12-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger car interior.\nScene cue: ハルは ゆっくり 歩きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-13-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 帽子は ベンチの 下に あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-13-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ハル ここに あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-13-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 女の子 ありがとう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-13-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ソラ 風が 強いから 持ちましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-13-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 先生 よく 見つけました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 13,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-13-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ハルは 帽子を 渡します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-14-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town outdoor bus stop.\nScene cue: バス停です 雨が また 強く なります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-14-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town outdoor bus stop.\nScene cue: 先生 早く バスに 乗りましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-14-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town outdoor bus stop.\nScene cue: ソラ 傘を 使います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-14-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town outdoor bus stop.\nScene cue: ハル となりの 人にも 入って ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-14-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town outdoor bus stop.\nScene cue: となりの 人 ありがとうございます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 14,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-14-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town outdoor bus stop.\nScene cue: みんなは バスを 待ちます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-15-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 帰りの バスです ハルは 少し ねむいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-15-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 先生 今日は 予定と 違う 旅行でした\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-15-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ソラ でも 楽しかったです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-15-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: ハル 山の ことを 博物館で 勉強しました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-15-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: 先生 来月 天気が よければ 山へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 15,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-15-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: inside a passenger local bus looking out.\nScene cue: みんなは 拍手します\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-16-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校に 戻ります 母が 迎えに 来ています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-16-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母 雨で 大変でしたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-16-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ハル 山には 行かなかったけど 安全でした\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-16-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 父 それが よい 判断です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-16-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ハル 来月 また 行けるかも\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 16,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-16-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母は うれしそうです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-17-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 五月の 朝です 空は 明るいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-17-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 今日は 山へ 行きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-17-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ハル 今度は 晴れですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-17-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ソラ 水筒を 二本 持ちました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-17-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 暑いので 水を 飲みます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 17,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-17-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: みんなは バスに 乗ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-18-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 山の 入口です 木が たくさん あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-18-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 ここから ゆっくり 上がります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-18-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ハル 道は 広いですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-18-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ソラ でも 石が あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-18-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 足もとを よく 見て\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 18,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-18-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: みんなは 並んで 歩きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-19-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 山の 道です 鳥の 声が 聞こえます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-19-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ハル 鳥が 歌って います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-19-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ソラ 写真を 撮って いいですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-19-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 先生 道の 横で 止まって 撮ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-19-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ソラ 分かりました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 19,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-19-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: カメラが カシャと 鳴ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-20-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic riverbank.\nScene cue: 少し 高い 場所です 町が 小さく 見えます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-20-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic riverbank.\nScene cue: ハル 景色が きれいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-20-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic riverbank.\nScene cue: 女の子 海も 見えます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-20-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic riverbank.\nScene cue: 先生 遠くに 川も あります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-20-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic riverbank.\nScene cue: ソラ 先月は 見えませんでしたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 20,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-20-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic riverbank.\nScene cue: ハル 今日は よく 見えます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-21-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 休む 場所です 先生が 時計を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-21-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 先生 十分 休みます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-21-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ハル 水を 飲みます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-21-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ソラ お菓子は 食べても いいですか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-21-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 先生 少し だけです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 21,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-21-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: みんなは ベンチに すわります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-22-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 出発の 前です 女の子が かばんを 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-22-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 女の子 スカーフが ありません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-22-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ハル どこで 見ましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-22-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 女の子 さっき ベンチの 上に ありました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-22-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 先生 みんなで 近くを 探しましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 22,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-22-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ソラ ぼくは 下を 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-23-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ベンチの 後ろです 白い スカーフが 木に かかっています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-23-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ハル ありました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-23-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 女の子 よかった\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-23-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: 先生 風で 飛んだのですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-23-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: ソラ 帽子の 時と 同じです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 23,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-23-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: wooden bench in a green public park.\nScene cue: みんなは 笑います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-24-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 山の 上です 昼ごはんの 時間です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-24-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 ここで 弁当を 食べます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-24-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ハル 今日は 外で 食べられます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-24-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ソラ 空が 広いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-24-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 女の子 お茶が おいしいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 24,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-24-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: みんなは 山を 見ながら 食べます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-25-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 帰り道です 先生は みんなの 番号を 数えます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-25-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 先生 一番 二番 三番\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-25-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ハル 全員 いますか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-25-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 先生 はい みんな います\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-25-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: ソラ 下りは ゆっくり ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 25,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-25-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: small town street road.\nScene cue: 先生 そうです 急ぎません\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-26-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 山の 出口です バスが 待っています\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-26-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 くつの 土を 落として ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-26-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ハル ズボンも 少し きたないです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-26-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: ソラ 旅行の しるしです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-26-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: 先生 家で 洗って ください\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 26,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-26-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: scenic mountain trail with trees.\nScene cue: みんなは バスに 乗ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-27-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 学校です 夕方の 風は 涼しいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-27-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 母 今日は 山へ 行けましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-27-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ハル はい 春の 山を 見ました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-27-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: 父 写真も 撮りましたか\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-27-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ハル たくさん 撮りました\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 27,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-27-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: Japanese school campus building.\nScene cue: ソラは 手を 振って 帰ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-28-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 家です ハルは 写真を テレビで 見ます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-28-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 川の 写真が きれいです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-28-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 父 空も 青いです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-28-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ハル 雨の日の 博物館も よかったです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-28-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: 母 二つの 旅行に なりましたね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 28,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-28-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy Japanese home interior.\nScene cue: ハルは うなずきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-29-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 夜です ハルは 日記を 書きます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-29-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ハル 雨の日は 無理を しない\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-29-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ハル 晴れの日は 山を 楽しむ\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-29-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ハル どちらも 大切な 勉強です\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-29-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 母 いい 日記ですね\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 29,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-29-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 雨の日の 山の 旅行は 終わります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 1,
+      "output": "assets/comics/weather_trip/page-30-panel-01.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 次の 月曜日です 先生が 写真を 黒板に 貼ります\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 2,
+      "output": "assets/comics/weather_trip/page-30-panel-02.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 先生 旅行で 学んだ ことを 話しましょう\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 3,
+      "output": "assets/comics/weather_trip/page-30-panel-03.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ハル 天気を 見て 予定を 変えることです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 4,
+      "output": "assets/comics/weather_trip/page-30-panel-04.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: ソラ 安全に 帰ることです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 5,
+      "output": "assets/comics/weather_trip/page-30-panel-05.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: 女の子 友だちの 物も よく 見ることです\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    },
+    {
+      "page": 30,
+      "panel": 6,
+      "output": "assets/comics/weather_trip/page-30-panel-06.png",
+      "prompt": "Create a clean watercolor anime-style single comic panel for a Japanese learning manga.\nSetting: cozy home bedroom at night.\nScene cue: みんなは 大きく うなずきます\nNo readable text, no letters, no numbers, no captions, no watermarks, no speech bubbles.\nDo not split the image into multiple panels."
+    }
+  ]
+}

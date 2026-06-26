@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>N5 可点读漫画书库</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #f7ecd8, #fffaf0);
+      color: #171513;
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    }
+    main {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 42px 0;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 4.5rem);
+      line-height: .95;
+      margin: 0 0 14px;
+      text-shadow: 2px 2px 0 rgba(0,0,0,0.05);
+    }
+    p {
+      font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+      font-weight: 800;
+      color: #4a453f;
+      margin-bottom: 32px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 28px;
+    }
+    .book {
+      border: 4px solid #171513;
+      background: #fffdf6;
+      box-shadow: 8px 8px 0 #171513;
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .book:hover {
+      transform: translate(-4px, -4px);
+      box-shadow: 12px 12px 0 #171513;
+    }
+    .book-cover {
+      width: 100%;
+      aspect-ratio: 2/3;
+      object-fit: cover;
+      border-bottom: 4px solid #171513;
+      background: #eae5d9;
+    }
+    .book-info {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex-grow: 1;
+    }
+    .book-info strong {
+      font-size: 1.4rem;
+      line-height: 1.25;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .book-info span {
+      font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+      font-weight: 500;
+      font-size: 0.88rem;
+      color: #5c554e;
+      display: block;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+    .book-info small {
+      font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+      font-weight: 800;
+      font-size: 0.8rem;
+      color: #171513;
+      border-top: 2px dashed #e4d8c8;
+      padding-top: 10px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>N5 可点读漫画书库</h1>
+    <p>每本 30 页，每页 6 格。首次出现词汇彩色标注中文，每页有可展开单词表。</p>
+    <section class="grid">
+    <a class="book" href="books/blue_ticket.html">
+      <img class="book-cover" src="assets/comics/blue_ticket/cover.webp" alt="青い電車のきっぷ 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>青い電車のきっぷ</strong>
+          <span>なくした切符を、五時までに届ける物語</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/lost_lunchbox.html">
+      <img class="book-cover" src="assets/comics/lost_lunchbox/cover.webp" alt="お弁当は どこですか 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>お弁当は どこですか</strong>
+          <span>朝の家から学校まで、家族と友だちで探す話</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/first_errand.html">
+      <img class="book-cover" src="assets/comics/first_errand/cover.webp" alt="はじめての おつかい 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>はじめての おつかい</strong>
+          <span>買い物メモを持って町を歩く物語</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/clinic_day.html">
+      <img class="book-cover" src="assets/comics/clinic_day/cover.webp" alt="ゆうとの 熱 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>ゆうとの 熱</strong>
+          <span>体の言葉と病院での会話を学ぶ物語</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/library_key.html">
+      <img class="book-cover" src="assets/comics/library_key/cover.webp" alt="図書館の 小さい 鍵 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>図書館の 小さい 鍵</strong>
+          <span>本と学校の言葉をつなぐ静かな探し物</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/weather_trip.html">
+      <img class="book-cover" src="assets/comics/weather_trip/cover.webp" alt="雨の日の 山の 旅行 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>雨の日の 山の 旅行</strong>
+          <span>天気を見て、無理をしない旅を考える話</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/town_map_cat.html">
+      <img class="book-cover" src="assets/comics/town_map_cat/cover.webp" alt="町の 地図と 白い 猫 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>町の 地図と 白い 猫</strong>
+          <span>地図を読んで、迷子の猫を家へ帰す話</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/new_friend_class.html">
+      <img class="book-cover" src="assets/comics/new_friend_class/cover.webp" alt="新しい 友だちの 名前 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>新しい 友だちの 名前</strong>
+          <span>転校生とクラスが少しずつ仲よくなる話</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  
+    <a class="book" href="books/sunday_cleaning.html">
+      <img class="book-cover" src="assets/comics/sunday_cleaning/cover.webp" alt="日曜日の 大そうじ 封面" loading="lazy">
+      <div class="book-info">
+        <div>
+          <strong>日曜日の 大そうじ</strong>
+          <span>家族で家を片づけて、大切な物を見つける話</span>
+        </div>
+        <small>30ページ / 180コマ</small>
+      </div>
+    </a>
+  </section>
+  </main>
+</body>
+</html>
